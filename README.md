@@ -1,2 +1,2 @@
 # atminasspele
-Atmiņas spēle balstīta uz filmām un tās aktieriem.
+Spēle ir par hex kodu savienošanu ar atbilsotšo krāsu
